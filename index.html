@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Putri Safitri Wahyu P. — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            blush: {
+              50: '#FFF9FA',
+              100: '#FFF0F3',
+              200: '#FCE4EC',
+              300: '#F8C8D8',
+              400: '#F2A3BE',
+              500: '#E57A9E',
+              600: '#C95A82',
+              700: '#9F3F63',
+            },
+            plum: {
+              900: '#3D2631',
+              700: '#634755',
+              500: '#8E7280',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FFF9FA;
+      color: #3D2631;
+    }
+    .soft-card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid rgba(248, 200, 216, 0.65);
+      backdrop-filter: blur(8px);
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-blush-200 selection:text-plum-900">
+
+  <header class="sticky top-0 z-50 bg-blush-50/85 backdrop-blur-md border-b border-blush-200/70">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#hero" class="font-serif text-xl font-semibold tracking-tight text-plum-900">
+        Putri<span class="text-blush-500">.</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-plum-700">
+        <a href="#tentang" class="hover:text-blush-600 transition-colors">Tentang</a>
+        <a href="#pengalaman" class="hover:text-blush-600 transition-colors">Pengalaman</a>
+        <a href="#karya" class="hover:text-blush-600 transition-colors">Karya & Sosmed</a>
+        <a href="#keahlian" class="hover:text-blush-600 transition-colors">Keahlian</a>
+        <a href="#kontak" class="px-4 py-2 rounded-full bg-blush-200 text-plum-900 hover:bg-blush-300 transition-colors">
+          Hubungi Saya
+        </a>
+      </nav>
+      <button id="menu-btn" aria-label="Buka menu" class="md:hidden p-2 rounded-lg text-plum-900 hover:bg-blush-100">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-blush-50 border-t border-blush-200/70 px-5 py-4 space-y-3 text-sm font-medium text-plum-700">
+      <a href="#tentang" class="block py-1 hover:text-blush-600">Tentang</a>
+      <a href="#pengalaman" class="block py-1 hover:text-blush-600">Pengalaman</a>
+      <a href="#karya" class="block py-1 hover:text-blush-600">Karya & Sosmed</a>
+      <a href="#keahlian" class="block py-1 hover:text-blush-600">Keahlian</a>
+      <a href="#kontak" class="block py-2 px-4 rounded-full bg-blush-200 text-plum-900 text-center">Hubungi Saya</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="relative overflow-hidden pt-12 pb-20 sm:pt-20 sm:pb-28">
+      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-blush-200/55 blur-3xl"></div>
+      <div class="pointer-events-none absolute top-40 -left-24 w-80 h-80 rounded-full bg-blush-100/80 blur-3xl"></div>
+
+      <div class="relative max-w-6xl mx-auto px-5 sm:px-8 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush-100 border border-blush-200 text-xs font-semibold uppercase tracking-widest text-blush-700">
+            <span class="w-2 h-2 rounded-full bg-blush-500"></span>
+            Yogyakarta · Open to Collaborate
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-[3.5rem] leading-[1.15] font-semibold text-plum-900">
+            Putri Safitri Wahyu <span class="italic text-blush-600">Prihatiningsih</span>
+          </h1>
+
+          <p class="font-serif italic text-xl sm:text-2xl text-blush-600">
+            “A Journey of Knowledge, Care, and Impact”
+          </p>
+
+          <p class="text-plum-700 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+            Profesional di bidang <strong>Live Streaming Operations</strong>, <strong>Social Media Management</strong>, dan <strong>Content Creation</strong>. Berpengalaman lebih dari 3 tahun memimpin tim dan mengembangkan talenta di belakang layar, sekaligus aktif, ceria, dan adaptif tampil di depan layar sebagai <em>host</em> maupun <em>talent</em>.
+          </p>
+
+          <div class="flex flex-wrap justify-center lg:justify-start gap-3 pt-2">
+            <a href="#karya" class="px-6 py-3 rounded-full bg-blush-500 text-white font-semibold text-sm hover:bg-blush-600 transition-colors shadow-sm shadow-blush-300/60">
+              Lihat Karya & Akun
+            </a>
+            <a href="#kontak" class="px-6 py-3 rounded-full bg-white border border-blush-300 text-plum-900 font-semibold text-sm hover:bg-blush-100 transition-colors">
+              Diskusi & Kolaborasi
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 max-w-2xl mx-auto lg:mx-0">
+            <div class="soft-card rounded-2xl p-4 text-center">
+              <div class="font-serif text-2xl font-bold text-blush-600">3+ Th</div>
+              <div class="text-xs text-plum-500 mt-0.5">Live & Sosmed</div>
+            </div>
+            <div class="soft-card rounded-2xl p-4 text-center">
+              <div class="font-serif text-2xl font-bold text-blush-600">560+</div>
+              <div class="text-xs text-plum-500 mt-0.5">Sesi Live/Bulan</div>
+            </div>
+            <div class="soft-card rounded-2xl p-4 text-center">
+              <div class="font-serif text-2xl font-bold text-blush-600">7,2K+</div>
+              <div class="text-xs text-plum-500 mt-0.5">Followers Organik</div>
+            </div>
+            <div class="soft-card rounded-2xl p-4 text-center">
+              <div class="font-serif text-2xl font-bold text-blush-600">50+</div>
+              <div class="text-xs text-plum-500 mt-0.5">Kolaborasi UMKM</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="relative w-72 sm:w-80 lg:w-full max-w-sm">
+            <div class="absolute inset-0 bg-blush-200 rounded-[2.5rem] rotate-3 -z-10"></div>
+            <div class="soft-card rounded-[2.5rem] p-3 shadow-lg shadow-blush-200/60">
+              <img
+                src="IMG-20261225-WA0002.jpg"
+                alt="Putri Safitri Wahyu Prihatiningsih"
+                class="w-full aspect-[3/4] object-cover object-top rounded-[2rem]"
+              />
+            </div>
+            <div class="absolute -bottom-4 -left-4 soft-card rounded-2xl px-4 py-2.5 shadow-md">
+              <p class="text-xs font-semibold text-plum-900">Depan & Belakang Layar</p>
+              <p class="text-[11px] text-plum-500">Host · Talent · Social Media Officer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang" class="py-16 sm:py-24 bg-white/70 border-y border-blush-200/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-12 space-y-3">
+          <span class="text-xs font-semibold uppercase tracking-widest text-blush-600">Filosofi & Pendekatan</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-plum-900">
+            Menyatukan Strategi, Empati, dan Eksekusi Kreatif
+          </h2>
+          <p class="text-plum-700 text-sm sm:text-base leading-relaxed">
+            Lulusan Pengembangan Masyarakat Islam UIN Sunan Kalijaga (IPK 3.63/4.00) yang percaya bahwa setiap sesi <em>live streaming</em> dan konten media sosial adalah ruang membangun koneksi yang nyata.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <article class="soft-card rounded-3xl p-7 hover:-translate-y-1 transition-transform">
+            <div class="w-11 h-11 rounded-2xl bg-blush-100 text-blush-600 flex items-center justify-center font-serif font-bold text-lg mb-5">K</div>
+            <h3 class="font-serif text-xl font-semibold text-plum-900 mb-2">Knowledge</h3>
+            <p class="text-sm text-plum-700 leading-relaxed">
+              Memahami ritme operasional <em>social commerce</em>, manajemen jadwal ratusan sesi live, rekrutmen talenta, hingga strategi konten organik di TikTok yang berbasis <em>hook</em> dan audiens.
+            </p>
+          </article>
+
+          <article class="soft-card rounded-3xl p-7 hover:-translate-y-1 transition-transform">
+            <div class="w-11 h-11 rounded-2xl bg-blush-100 text-blush-600 flex items-center justify-center font-serif font-bold text-lg mb-5">C</div>
+            <h3 class="font-serif text-xl font-semibold text-plum-900 mb-2">Care</h3>
+            <p class="text-sm text-plum-700 leading-relaxed">
+              Membina tim operasional dan puluhan host freelance dengan komunikasi yang hangat, suportif, dan adaptif agar performa tetap konsisten sekaligus nyaman berkembang.
+            </p>
+          </article>
+
+          <article class="soft-card rounded-3xl p-7 hover:-translate-y-1 transition-transform">
+            <div class="w-11 h-11 rounded-2xl bg-blush-100 text-blush-600 flex items-center justify-center font-serif font-bold text-lg mb-5">I</div>
+            <h3 class="font-serif text-xl font-semibold text-plum-900 mb-2">Impact</h3>
+            <p class="text-sm text-plum-700 leading-relaxed">
+              Berorientasi pada hasil nyata: peningkatan penjualan hingga 80% saat live, pertumbuhan akun bisnis organik dari 0 ke ribuan pengikut, serta konten yang menjangkau ratusan ribu penonton.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pengalaman" class="py-16 sm:py-24">
+      <div class="max-w-4xl mx-auto px-5 sm:px-8">
+        <div class="text-center mb-12 space-y-2">
+          <span class="text-xs font-semibold uppercase tracking-widest text-blush-600">Rekam Jejak</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-plum-900">Pengalaman Profesional</h2>
+        </div>
+
+        <div class="space-y-6 border-l-2 border-blush-200 pl-6 sm:pl-8">
+          <div class="relative soft-card rounded-3xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-blush-500 ring-4 ring-blush-50"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="font-serif text-xl font-semibold text-plum-900">Owner & Social Media Strategist — Freesie by Puput</h3>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blush-100 text-blush-700">Sept 2025 – Sekarang</span>
+            </div>
+            <ul class="text-sm text-plum-700 space-y-1.5 list-disc list-inside leading-relaxed">
+              <li>Mengelola bisnis parcel buah & sayur dengan penjualan lebih dari 2.000 paket dalam 4 bulan.</li>
+              <li>Membangun dan mengembangkan akun TikTok <strong>@freesie_jogja</strong> secara organik dari 0 hingga 7.267 pengikut dan 126,3 rb suka.</li>
+              <li>Merencanakan konsep, produksi, editing, serta penyampaian konten produk yang dekat dengan audiens.</li>
+            </ul>
+          </div>
+
+          <div class="relative soft-card rounded-3xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-blush-400 ring-4 ring-blush-50"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="font-serif text-xl font-semibold text-plum-900">Leader Host Management — PT. ASA Indonesia</h3>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blush-100 text-blush-700">Feb 2023 – Maret 2026</span>
+            </div>
+            <ul class="text-sm text-plum-700 space-y-1.5 list-disc list-inside leading-relaxed">
+              <li>Memimpin tim Host Management (1 Host Management Development & 3 Operator).</li>
+              <li>Mengelola lebih dari 40 host freelance dan mengoordinasikan 560+ sesi live streaming setiap bulan.</li>
+              <li>Melakukan rekrutmen 100+ host freelance per tahun serta menjaga kualitas performa dan komunikasi tim.</li>
+            </ul>
+          </div>
+
+          <div class="relative soft-card rounded-3xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-blush-300 ring-4 ring-blush-50"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="font-serif text-xl font-semibold text-plum-900">Host Livestream — PT. Asia Trade Perkasa</h3>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blush-100 text-blush-700">Ags 2025 – Okt 2025</span>
+            </div>
+            <ul class="text-sm text-plum-700 space-y-1.5 list-disc list-inside leading-relaxed">
+              <li>Membawakan sesi live streaming promosi produk secara interaktif dengan 1.000+ penonton per sesi.</li>
+              <li>Berkontribusi meningkatkan penjualan hingga 80% melalui teknik komunikasi persuasif.</li>
+            </ul>
+          </div>
+
+          <div class="relative soft-card rounded-3xl p-6">
+            <span class="absolute -left-[33px] sm:-left-[41px] top-7 w-4 h-4 rounded-full bg-blush-300 ring-4 ring-blush-50"></span>
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-2">
+              <h3 class="font-serif text-xl font-semibold text-plum-900">Host Livestream — CV. Fishkinian Aquatic Indonesia</h3>
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blush-100 text-blush-700">Des 2023 – Mei 2024</span>
+            </div>
+            <ul class="text-sm text-plum-700 space-y-1.5 list-disc list-inside leading-relaxed">
+              <li>Menghadirkan sesi promosi yang komunikatif dan interaktif dengan capaian 1.000+ penonton per sesi.</li>
+              <li>Mendorong peningkatan penjualan hingga 80% lewat pendekatan storytelling dan interaksi langsung.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="karya" class="py-16 sm:py-24 bg-white/70 border-y border-blush-200/60">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="max-w-2xl mx-auto text-center mb-12 space-y-3">
+          <span class="text-xs font-semibold uppercase tracking-widest text-blush-600">Social Media & Talent Showcase</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-semibold text-plum-900">
+            Karya di Depan & Belakang Layar
+          </h2>
+          <p class="text-plum-700 text-sm sm:text-base">
+            Bukti nyata pengelolaan akun media sosial organik, produksi konten kuliner, hingga keberanian tampil <em>all out</em> sebagai talent.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-7">
+          <article class="soft-card rounded-3xl overflow-hidden flex flex-col">
+            <div class="aspect-[9/14] bg-blush-100 overflow-hidden">
+              <img
+                src="IMG-20261225-WA0003.jpg"
+                alt="Grid konten TikTok Puput Hobi Jajan Jogja"
+                class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-blush-600">Content Creator · Food & Lifestyle</span>
+              <h3 class="font-serif text-xl font-semibold text-plum-900 mt-1 mb-2">Puput Hobi Jajan Jogja</h3>
+              <p class="text-sm text-plum-700 leading-relaxed mb-4">
+                Mengelola akun kuliner dengan 2.000+ pengikut dan berkolaborasi bersama 50+ UMKM. Mengolah <em>hook</em> visual dan ulasan jujur hingga meraih ratusan ribu tayangan (387 rb, 249,6 rb, dan 175,8 rb <em>views</em>).
+              </p>
+              <div class="mt-auto pt-3 border-t border-blush-100 flex flex-wrap gap-2 text-[11px] font-medium text-blush-700">
+                <span class="px-2.5 py-1 rounded-full bg-blush-100">Storytelling</span>
+                <span class="px-2.5 py-1 rounded-full bg-blush-100">50+ UMKM</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="soft-card rounded-3xl overflow-hidden flex flex-col">
+            <div class="aspect-[9/14] bg-blush-100 overflow-hidden">
+              <img
+                src="IMG-20261225-WA0004.jpg"
+                alt="Akun TikTok Freesie by Puput"
+                class="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-blush-600">Owner & Social Media Management</span>
+              <h3 class="font-serif text-xl font-semibold text-plum-900 mt-1 mb-2">Freesie by Puput</h3>
+              <p class="text-sm text-plum-700 leading-relaxed mb-4">
+                Membangun akun TikTok bisnis <strong>@freesie_jogja</strong> dari nol hingga <strong>7.267 pengikut</strong> dan <strong>126,3 rb suka</strong>, dengan konten proses produksi & promosi yang mendorong 2.000+ paket terjual dalam 4 bulan.
+              </p>
+              <div class="mt-auto pt-3 border-t border-blush-100 flex flex-wrap gap-2 text-[11px] font-medium text-blush-700">
+                <span class="px-2.5 py-1 rounded-full bg-blush-100">Organic Growth</span>
+                <span class="px-2.5 py-1 rounded-full bg-blush-100">7.267 Followers</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="soft-card rounded-3xl overflow-hidden flex flex-col">
+            <div class="aspect-[9/14] bg-blush-100 overflow-hidden">
+              <img
+                src="IMG-20261225-WA0005.jpg"
+                alt="Konten TikTok Nutriflakes Herbaloka bersama Putri sebagai talent"
+                class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-blush-600">On-Screen Talent · Acting</span>
+              <h3 class="font-serif text-xl font-semibold text-plum-900 mt-1 mb-2">Nutriflakes Herbaloka</h3>
+              <p class="text-sm text-plum-700 leading-relaxed mb-4">
+                Contoh peran di depan layar sebagai talent konten komedi untuk akun brand perusahaan. Nyaman berakting <em>all out</em> dan ekspresif, meraih 3.656 suka, 65 komentar, dan 67 <em>share</em>.
+              </p>
+              <div class="mt-auto pt-3 border-t border-blush-100 flex flex-wrap gap-2 text-[11px] font-medium text-blush-700">
+                <span class="px-2.5 py-1 rounded-full bg-blush-100">Brand Talent</span>
+                <span class="px-2.5 py-1 rounded-full bg-blush-100">All-Out Acting</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
